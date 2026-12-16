@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "climate-tech-esg-carbon-telemetry"
+version = "0.1.0"
+description = "Supply-chain carbon accounting and ESG telemetry engine with Next.js dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+
+[project.scripts]
+esg-telemetry = "esg_telemetry.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["esg_telemetry*"]
