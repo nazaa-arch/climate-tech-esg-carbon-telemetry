@@ -1,5 +1,7 @@
 # Climate Tech Carbon & Supply-Chain ESG Telemetry
 
+[![CI](https://github.com/nazaa-arch/climate-tech-esg-carbon-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/climate-tech-esg-carbon-telemetry/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A Python + Next.js climate-tech telemetry starter repository for tracking **Scope 1, Scope 2, and Scope 3 supply-chain carbon emissions**, ranking supplier decarbonization hotspots, detecting telemetry spikes, and evaluating **green-finance readiness** across industrial and cold-chain operations in Indonesia and ASEAN.
 
 ## Purpose
