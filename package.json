@@ -1,6 +1,6 @@
 {
   "name": "climate-tech-esg-carbon-telemetry",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Supply-chain carbon accounting and ESG telemetry dashboard for climate-tech operations.",
   "scripts": {
